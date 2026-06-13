@@ -1,0 +1,19 @@
+1. category need be master setup - done
+2. SKU code non mandatory - done  
+3. returned should able to revoked and change to status again into active rental 
+4. all date fileds should be dd-mmm-yyyy - done 
+5. rental should able to be edited and viewed 
+6. report needed to be like for this customer how many items are give rental or sales - done 
+7. sales should be editable and viewed - done 
+8. rental- need to shows in the table like how many days remaining to return the rental item and how much days passed overal total of the rental amount not day amount eg; 5days the rental given so 10is the day price so then 10*5 = 50 need to show
+9. filters need to filter out this month,week, past month, week or custom based on that for rental rental from and to date based filter need to give, sales - sales date --done
+10. dashboard - date filter needed - done in reports filter
+11. when rental - period is choose based on the period the amount is tally automatically it can be edited when rental - v2 pending
+12. before rental end need to fileter the porduct if the item is going to to end the rental period with 5 to 10 days need to filter that item only this need to be range filter - v2 pending
+
+
+
+returned should able to revoked and change to status again into active rental 
+rental should able to be edited and viewed - done 
+rental- need to shows in the table like how many days remaining to return the rental item and how much days passed overal total of the rental amount not day amount eg; 5days the rental given so 10is the day price so then 10*5 = 50 need to show - done 
+
